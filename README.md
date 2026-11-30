@@ -1,16 +1,120 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Full Stack Employee Management System built using React, Node.js, Express.js, and MongoDB.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Employee Management System is a web application that allows administrators to manage employee records efficiently through a user-friendly dashboard.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new employees
+- View all employee records
+- Update employee details
+- Delete employee records
+- Search employees by name, email, or job role
+- Dashboard with employee statistics
+- Form validation
+- Loading and error handling
+- Responsive user interface
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend**
+- React.js
+- CSS
+- Axios
+- Vite
+
+**Backend**
+- Node.js
+- Express.js
+- REST API
+
+**Database**
+- MongoDB
+- Mongoose
+
+**Tools**
+- Visual Studio Code
+- Git
+- GitHub
+- Postman
+
+## Project Structure
+
+```text
+employee-management-system/
+├── backend/
+│   ├── models/
+│   ├── package.json
+│   ├── package-lock.json
+│   └── server.js
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── package-lock.json
+├── .gitignore
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Setup Backend
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+```
+
+Start the backend:
+
+```bash
+node server.js
+```
+
+Backend runs on:
+
+`http://localhost:5000`
+
+### 3. Setup Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite.
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /employees | Get all employees |
+| POST | /employees | Add employee |
+| PUT | /employees/:id | Update employee |
+| DELETE | /employees/:id | Delete employee |
+
+## Author
+
+**Raagul P**
+
+B.Tech – Artificial Intelligence and Data Science
+
+GitHub: https://github.com/Raagulvp
