@@ -32,7 +32,7 @@ function App () {
       setLoading(true);
       setError("");
 
-      const response = await axios.get(API);
+      const response = await axios.get(`${API}/employees`);
 
       setEmployees(response.data);
     } catch (error) {
