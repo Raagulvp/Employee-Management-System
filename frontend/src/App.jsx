@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/employees";
+const API = "https://employee-management-system-62mv.onrender.com";
 
 const initialForm = {
   name: "",
@@ -36,7 +36,8 @@ function App () {
 
       setEmployees(response.data);
     } catch (error) {
-      setError("Unable to load employees. Please try again.");
+      console.log("Fetch Error:", error);
+      setError(error.message);
     } finally {
       setLoading(false);
     }
